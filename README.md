@@ -1,0 +1,1 @@
+# Sistema-de-Gerenciamento-Escolar---Atividade-L-gica-de-Programa-o-Faculdade-Impacta-
